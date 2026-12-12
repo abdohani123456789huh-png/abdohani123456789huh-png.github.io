@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.dalilalmuslim",
+    "sha256_cert_fingerprints": ["41:22:B4:11:B4:C7:0B:4C:AA:F2:0D:E2:1E:15:CF:C8:6D:42:90:A2:9A:C2:E1:17:76:E2:0E:D2:64:E3:DA:EC"]
+  }
+}]
